@@ -1,0 +1,29 @@
+# --- Core Deep Learning (PyTorch) ---
+# Nota: O pip instalará a versão padrão (geralmente CUDA/GPU).
+# Para forçar CPU (recomendado para seu i5), instale manualmente antes:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+
+# --- Framework & Modelos ---
+# BasicSR: Framework de Super-Resolução usado pelo SwinFIR
+# Timm: Biblioteca de modelos de visão (necessária para Swin Transformer)
+basicsr
+timm
+
+# --- Processamento de Imagem & Dados ---
+# OpenCV: Leitura e manipulação de imagens (Resize, Padding)
+# Numpy: Operações matriciais
+# LMDB: Banco de dados de alta performance para imagens (opcional, mas recomendado)
+opencv-python
+numpy
+lmdb
+Pillow
+
+# --- Utilitários & Configuração ---
+# PyYAML: Para ler os arquivos .yml de configuração
+# TQDM: Para as barras de progresso no terminal
+pyyaml
+tqdm
+scipy

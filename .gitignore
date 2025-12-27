@@ -1,0 +1,62 @@
+# ==========================================
+# 1. AMBIENTES VIRTUAIS E SISTEMA
+# ==========================================
+# Ambientes Python (Venv padrão)
+venv/
+env/
+.env
+
+# Ambientes Conda (Caso instalados localmente)
+.conda/
+.anaconda/
+.sh
+# Cache do Python (Compilados)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações de IDEs
+.vscode/
+.idea/
+*.swp
+
+# ==========================================
+# 2. DADOS (CRÍTICO - NÃO REMOVA)
+# ==========================================
+# Ignora todo o dataset bruto e processado
+data/raw/*
+data/processed/*
+
+# Mantém a estrutura de pastas para quem clonar
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ==========================================
+# 3. RESULTADOS DO TREINO
+# ==========================================
+# Logs, checkpoints, imagens de teste e estados de treino
+experiments/
+tb_logger/
+
+# Arquivos pesados soltos na raiz (Segurança extra)
+*.pth
+*.state
+*.log
+
+# ==========================================
+# 4. CÓDIGO EXTERNO E GERADO
+# ==========================================
+# Ignora o código do SwinFIR (o environment.py baixa isso sozinho)
+models/swinfir/
+
+# Ignora o launcher gerado dinamicamente
+models/swinfir/run_local.py
+
+# Ignora configurações locais temporárias
+options.yml
+
+# ==========================================
+# 5. SISTEMA OPERACIONAL
+# ==========================================
+.DS_Store
+Thumbs.db
